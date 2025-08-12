@@ -1,9 +1,9 @@
-//estimado esto no funciona
+//lo siento mucho disculpa
 public void main(){
     system.out.println("Hello world")
 }
 
-//estimado esto no funciona, arregle esto porfa
+//lo siento mucho disculpa
 public void saludo(){
-    return "Hola, cómo estás?"
+    return "How are you guys?"
 }
