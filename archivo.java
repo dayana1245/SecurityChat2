@@ -1,9 +1,9 @@
-//lo siento mucho disculpa
+//bacano cuadro
 public void main(){
     system.out.println("Hello world")
 }
 
-//lo siento mucho disculpa
+//bacano cuadro
 public void saludo(){
     return "How are you guys?"
 }
